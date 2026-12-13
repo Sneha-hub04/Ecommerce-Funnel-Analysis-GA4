@@ -217,3 +217,9 @@ The experiment should be evaluated using a statistically appropriate test with s
 This project demonstrates practical skills in:
 
 **SQL Analysis • Funnel Analysis • Product Analytics • User Segmentation • Conversion Analysis • Revenue Analysis • Experiment Design • Business Recommendations**
+
+
+## Contributors
+
+- Sneha Bains ([@Sneha-hub04](https://github.com/Sneha-hub04))
+- Khush Singla ([@Khush088](https://github.com/Khush088))
